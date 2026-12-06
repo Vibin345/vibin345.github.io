@@ -1,0 +1,1 @@
+Open index.html locally. Upload all files and assets to the GitHub Pages repository root. Each navigation item opens a separate HTML page. Project data is synthetic; portrait is AI-generated. No build step required.
